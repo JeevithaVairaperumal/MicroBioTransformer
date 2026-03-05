@@ -1,0 +1,23 @@
+{
+  "test_accuracy": 0.7503,
+  "best_val_accuracy": 0.7459,
+  "best_epoch": 36,
+  "total_samples": 30933,
+  "hidden_dim": 128,
+  "epochs_trained": 50,
+  "label_map": {
+    "Low": 0,
+    "Medium": 1,
+    "High": 2
+  },
+  "risk_map": {
+    "0": "Low",
+    "1": "Medium",
+    "2": "High"
+  },
+  "node_counts": {
+    "drugs": 42934,
+    "bacteria": 5794,
+    "enzymes": 36
+  }
+}
