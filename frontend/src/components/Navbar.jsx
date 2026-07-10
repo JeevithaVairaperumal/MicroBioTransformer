@@ -6,7 +6,7 @@ export default function Navbar({ theme, toggleTheme }) {
     <nav className="navbar">
       <Link to="/" className="navbar-logo">
         <div className="navbar-logo-icon">🧬</div>
-        MicroBioTransform
+        <p>MicroBio</p><br></br><p>Transform</p>
       </Link>
       <div className="navbar-right">
         {[["Home","/"],["Graph Explorer","/explorer"],["About","/about"]].map(([label,path]) => (

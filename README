@@ -1,0 +1,104 @@
+# 🧬 MicroBioTransform: AI-Powered Drug Biotransformation Analysis
+
+MicroBioTransform is an AI-powered web application that predicts microbial drug biotransformation using a Heterogeneous Graph Neural Network (HeteroGNN). The system helps analyze interactions between drugs, microbes, enzymes, and genes through an interactive dashboard.
+
+## 🚀 Features
+
+- Drug biotransformation prediction
+- Microbe–drug interaction analysis
+- Enzyme and gene relationship prediction
+- Graph-based biological network analysis
+- Interactive React dashboard
+- FastAPI backend
+- PyTorch Geometric-based GNN model
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React
+- Vite
+- JavaScript
+- CSS
+
+### Backend
+- FastAPI
+- Python
+- PyTorch
+- PyTorch Geometric
+- RDKit
+- Pandas
+- NumPy
+
+## 📂 Project Structure
+
+```
+microBioTransform/
+│
+├── backend/
+├── frontend/
+├── datasets/
+├── README.md
+└── .gitignore
+```
+
+## ⚙️ Installation
+
+### Backend
+
+```bash
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+uvicorn main:app --reload
+```
+
+Backend runs at:
+
+```
+http://127.0.0.1:8000
+```
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend runs at:
+
+```
+http://localhost:5173
+```
+
+## 📊 Model
+
+- Model: Heterogeneous Graph Neural Network (HeteroGNN)
+- Framework: PyTorch Geometric
+- Backend: FastAPI
+- Test Accuracy: **75.03%**
+
+## 📸 Screenshots
+
+### Home Page
+
+![Home Page](screenshots/home.png)
+
+---
+
+### Prediction Dashboard
+
+![Prediction Dashboard](screenshots/prediction.png)
+
+---
+
+### Prediction Result
+
+![Prediction Result](screenshots/result.png)
+
+
+## 📄 License
+
+This project is developed for educational and research purposes.
